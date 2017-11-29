@@ -1,17 +1,26 @@
 # Welcome to the Demo-One-Cloud wiki!
 
-##Protected Branches
+##   1. Protected Branches
 
-###  - Master
-   This branch is a representation of the production enviroment
-###  - QA Branch
+
+
+### 1.1. Master
+ ***
+  This branch is a representation of the production enviroment
+### 1.2. QA Branch
+ ***
    UATs for clients 
-###  - Integration Branch
+
+### 1.3. Integration Branch
+ ***
    UATs Release managers and integration enviroment
-###  - developer configuration Branch
+### 1.4. Developer Configuration Branch
    Branch to the configuration of a test enviroment with elements depending on the enviroment (e.g. email alerts)
 
-##Unprotected Branches
 
-   -  change request XXX
+
+## 2. Unprotected Branches
+
+### 2.2. Change Request XXX 
+***
    One branch for each development.
